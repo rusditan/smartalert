@@ -1,0 +1,5 @@
+# AI Smart Alert Bot
+__pycache__/
+*.pyc
+.env
+*.log
